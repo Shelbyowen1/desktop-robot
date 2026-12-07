@@ -7,3 +7,5 @@ CircuitPython code for my ESP32 desk pet
 
 [Animated Eyes with Servos]
 -https://learn.adafruit.com/cardboard-window-skull-animated-led-eyes/code-the-window-skull
+
+#Using adafruit-blinka-displayio and pygame-ce to test
