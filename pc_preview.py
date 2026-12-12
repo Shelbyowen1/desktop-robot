@@ -11,6 +11,7 @@ from blinka_displayio_pygamedisplay import PyGameDisplay
 # 1. Create a virtual 320x240 screen on your PC monitor
 display = PyGameDisplay(width=320, height=240)
 
-while display.running:
 
+while display.running:
+    
     
